@@ -1,5 +1,9 @@
 # song-study
 
+[English README](README.en.md) · [贡献指南 / Contributing](CONTRIBUTING.md) · [MIT License](LICENSE) · [安全与隐私](SECURITY.md)
+
+> 本项目由 [FrostLark-XH](https://github.com/FrostLark-XH) 独立维护。歌曲研究依赖 AI 辅助与人工核验；Python 生成器读取已有结构化数据，可独立运行，不自动证明歌词、翻译或授权的准确性。
+
 想学一首歌，你只需要说出它的名字。
 
 剩下的交给 song-study。它自己去查——找到这首歌的歌词，追到最可靠的出处，辨清是哪一个录音版本，给每一个字标上读音，把意思译成你能懂的话，再顺着歌词往下挖：这首歌在唱什么，写给谁，背后发生过什么。
@@ -83,3 +87,7 @@ python build_pptx.py examples/scene-return/data.json scene-example.pptx
 python -m unittest discover -s scripts -p 'test_*.py'
 python scripts/test_line_ids.py
 ```
+
+## 开源与贡献
+
+欢迎通过 Issue 反馈问题，或提交聚焦于语言支持、文档、测试与视觉排版的 PR。详见 [贡献指南](CONTRIBUTING.md)。项目原创软件及文档采用 [MIT 许可证](LICENSE)；第三方依赖、字体、歌词、翻译、录音和用户提供的材料仍受各自授权约束。公开示例请使用原创、公版或合法授权内容。安全与隐私事项见 [SECURITY.md](SECURITY.md)。

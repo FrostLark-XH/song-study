@@ -4,3 +4,11 @@ __pycache__/
 *.tmp
 *.pptx
 _archive/
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.cc-connect/
